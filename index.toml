@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/emi.css"
+hash = "83c62e8e46d860131f6a6b7382cffc594acdad34ff2e7ff8bf2060787947a59b"
+
+[[files]]
 file = "mods/almanac.pw.toml"
 hash = "251d6b4f85e9436a0a5a978e35666788065c4352974f01071130107f8812e620"
 metafile = true
