@@ -1,12 +1,12 @@
 name = "viracraft"
 author = "fio"
-version = "0.1.1"
+version = "0.1.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "9e794f1184d02d35b821935eae4e57136d2372c903d8cd7b9aa8d41eaca6207c"
+hash = "859585aff36d1f865cdbec15b7d9b63037b4f4fdb4eec4fd33e9f95d0cc6e42a"
 
 [versions]
 minecraft = "1.21.1"
