@@ -15,11 +15,6 @@ hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
 metafile = true
 
 [[files]]
-file = "mods/berry-pouch.pw.toml"
-hash = "1ac33f042972dd19ab91befb315c8958793fe23a369d5de3e565d6e353d76e62"
-metafile = true
-
-[[files]]
 file = "mods/c2me-neoforge.pw.toml"
 hash = "97c1ad521ac48aaf6c07a54339dc94ba400df670ec5d98f3d81d14bd728586e4"
 metafile = true
@@ -32,6 +27,11 @@ metafile = true
 [[files]]
 file = "mods/chunky.pw.toml"
 hash = "1d5cc2b6dcfd1fc3adba4566b1c29b57ff1175316678c1f22e63cbc3e28a5ba0"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "9ee624f820caf21d82e85b82e14834285db3191aa718c5eddb8df1e07f405b04"
 metafile = true
 
 [[files]]
@@ -65,6 +65,11 @@ hash = "87ca8367ebf5d193fe05d89d5ca5c7022ac806c41f033daf22d26664b068389e"
 metafile = true
 
 [[files]]
+file = "mods/controlling.pw.toml"
+hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
+metafile = true
+
+[[files]]
 file = "mods/curios.pw.toml"
 hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
 metafile = true
@@ -87,6 +92,11 @@ metafile = true
 [[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
 metafile = true
 
 [[files]]
