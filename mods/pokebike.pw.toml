@@ -1,0 +1,13 @@
+name = "PokeBike [Cobblemon & Pixelmon Addon]"
+filename = "pokebike-neoforge-1.21.1-4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8eqU62OI/versions/zT6NmonI/pokebike-neoforge-1.21.1-4.1.jar"
+hash-format = "sha512"
+hash = "32649f022bd056bd0d7f40ea03905d14ea668e9e5fe5d3826909fdcd9fd0e967a680bdf7864a0e0e39aff0b31a991605f8cc0d3dab7fa584d45df59425f9a82b"
+
+[update]
+[update.modrinth]
+mod-id = "8eqU62OI"
+version = "zT6NmonI"

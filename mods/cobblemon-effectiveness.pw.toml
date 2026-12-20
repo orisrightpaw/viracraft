@@ -1,0 +1,13 @@
+name = "Cobblemon Effectiveness"
+filename = "cobeffectiveness-neoforge-0.4.0-beta.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/mCT9ubLg/versions/Ya28sMKm/cobeffectiveness-neoforge-0.4.0-beta.1.jar"
+hash-format = "sha512"
+hash = "30e27eec5dff5f8d9dd8f7112fbaebf368f6aec7d8d2e788e86563c0a61401f3342c2cb753780591e4424f0405fc44ae81e178132737549b93cc023a1b9eaee9"
+
+[update]
+[update.modrinth]
+mod-id = "mCT9ubLg"
+version = "Ya28sMKm"
