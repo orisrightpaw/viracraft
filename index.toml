@@ -5,6 +5,16 @@ file = "config/emi.css"
 hash = "83c62e8e46d860131f6a6b7382cffc594acdad34ff2e7ff8bf2060787947a59b"
 
 [[files]]
+file = "mods/accessories-compat-layer.pw.toml"
+hash = "b77da93300cfb9a239aa33ad731f9672ae3c74d3218aa149df89449962cb8594"
+metafile = true
+
+[[files]]
+file = "mods/accessories.pw.toml"
+hash = "2017362c793d95887d38b3353abb7c77f212175e82ed848296575ea0e466b7d7"
+metafile = true
+
+[[files]]
 file = "mods/almanac.pw.toml"
 hash = "251d6b4f85e9436a0a5a978e35666788065c4352974f01071130107f8812e620"
 metafile = true
@@ -12,6 +22,11 @@ metafile = true
 [[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
+metafile = true
+
+[[files]]
+file = "mods/berry-pouch.pw.toml"
+hash = "1ac33f042972dd19ab91befb315c8958793fe23a369d5de3e565d6e353d76e62"
 metafile = true
 
 [[files]]
@@ -42,6 +57,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-effectiveness.pw.toml"
 hash = "660f99cbb2818e821d4c17f8935956f7049a3b392b3b4365e66d7f395142aecb"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-mega-showdown.pw.toml"
+hash = "12b3c670c0edac54c72454005459693bc1f6ca6ee540397b73c053e981046b40"
 metafile = true
 
 [[files]]
@@ -197,6 +217,11 @@ metafile = true
 [[files]]
 file = "mods/overflowing-bars.pw.toml"
 hash = "cb40fc0e1e0a3338d57b34a5ba2612ae9a9f0e32619695c4da637a98b4e52cf3"
+metafile = true
+
+[[files]]
+file = "mods/owo-lib.pw.toml"
+hash = "6514f98b34602b789fc2dbcafe7a67468d1c94d74965a0142a79b7ab23628a9a"
 metafile = true
 
 [[files]]
