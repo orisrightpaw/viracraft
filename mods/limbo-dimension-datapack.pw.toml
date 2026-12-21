@@ -1,0 +1,13 @@
+name = "LIMBO Dimension Datapack"
+filename = "limbo-dimension-datapack-4.0.1-1.21.1-portal-fix.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/KpbQh4CC/versions/Up6NRa8M/limbo-dimension-datapack-4.0.1-1.21.1-portal-fix.jar"
+hash-format = "sha512"
+hash = "a6cfadffb8d3c5861c9070cb3d6f1b8d1f8ae7e3f45ef03cc52b471639208e74ac7ec069660248bd511f090919a758e9879a2d046501d453082e8c7840c2c610"
+
+[update]
+[update.modrinth]
+mod-id = "KpbQh4CC"
+version = "Up6NRa8M"
