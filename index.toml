@@ -550,6 +550,16 @@ hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
 metafile = true
 
 [[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "db09b78d9159698100a35ab1f3f512cb9954f1bc1b387eea429ccbbf168a96e0"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "e4efc28887c36a87252fe73c4cb57984fae5dd38fde442135ab6e0254de2bc25"
+metafile = true
+
+[[files]]
 file = "mods/spark.pw.toml"
 hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
 metafile = true
