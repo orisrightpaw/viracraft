@@ -110,6 +110,11 @@ hash = "b6b702e432d0a9089ab5ccbf0c83951f6afe1315822c668659b8b04e4f3b99f7"
 metafile = true
 
 [[files]]
+file = "mods/cosmeticarmours.pw.toml"
+hash = "6378edabab5209dc67d85ed876e419be140499f218e7ea4ec31b230b4d92df96"
+metafile = true
+
+[[files]]
 file = "mods/crate-delight.pw.toml"
 hash = "fb35a3daacc36dd8186f9e5aa5336bafe6c1c5813e6248fc5dfb076e3c24cb5c"
 metafile = true
@@ -317,6 +322,11 @@ metafile = true
 [[files]]
 file = "mods/particle-rain.pw.toml"
 hash = "d48dfe31def526a41edaab200483a52027b1c30dec145c2dc42ad872d435e145"
+metafile = true
+
+[[files]]
+file = "mods/patchouli.pw.toml"
+hash = "d7f360ebb9f009d6dc0b368cd8fa399bdff70c0f6ef931687b2a35137f72715d"
 metafile = true
 
 [[files]]
