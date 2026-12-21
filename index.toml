@@ -95,11 +95,6 @@ hash = "660f99cbb2818e821d4c17f8935956f7049a3b392b3b4365e66d7f395142aecb"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-knowlogy.pw.toml"
-hash = "be01368eba932fa526346f6fbbf2c319c5534befe10ee78191a9c22b0e96896c"
-metafile = true
-
-[[files]]
 file = "mods/cobblemon-mega-showdown.pw.toml"
 hash = "12b3c670c0edac54c72454005459693bc1f6ca6ee540397b73c053e981046b40"
 metafile = true
@@ -287,11 +282,6 @@ metafile = true
 [[files]]
 file = "mods/just-zoom.pw.toml"
 hash = "4c64dc39ebe1d44d39b5876848695d3f8d4670be71019509bf74905309ac2791"
-metafile = true
-
-[[files]]
-file = "mods/knowlogy.pw.toml"
-hash = "5519ac418243f4157d73056955a9d7cac7c22ad80c0881d7ce5d147a5565af26"
 metafile = true
 
 [[files]]
